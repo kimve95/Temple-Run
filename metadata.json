@@ -1,0 +1,8 @@
+{
+  "name": "Remix Temple Run 3D: Ancient Jungle Endless Runner",
+  "description": "An exciting 3D endless runner game with ancient temples, traps, coins, power-ups, character skins, and sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
